@@ -21,8 +21,7 @@ function Dashboard() {
   return (
     <div className="page">
       <h2>Dashboard</h2>
-      <p style={{ color: "#6b7280", marginBottom: "24px" }}>Welcome to SmartSpend — track your expenses easily!</p>
-
+      <p className="welcome-text">Welcome to Spendly — track your expenses easily!</p>
       <div className="card">
         <h3>Total Spent</h3>
         <p className="total-amount">₹{totalAmount}</p>

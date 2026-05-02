@@ -6,7 +6,7 @@ function Navbar() {
 
   return (
     <nav className="bg-blue-600 text-white px-6 py-4 flex justify-between items-center">
-      <h1 className="text-xl font-bold">💰 SmartSpend</h1>
+      <h1 className="text-xl font-bold"> Spendly</h1>
 
       <div className="flex gap-6">
         <Link to="/" className="hover:underline">Dashboard</Link>

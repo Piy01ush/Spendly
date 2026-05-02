@@ -1,10 +1,18 @@
-import { createContext, useState, useContext } from "react"
+import { createContext, useState, useContext, useEffect } from "react"
 
 const ExpenseContext = createContext()
 
 export function ExpenseProvider({ children }) {
   const [expenses, setExpenses] = useState([])
   const [darkMode, setDarkMode] = useState(false)
+
+  useEffect(() => {
+    if (darkMode) {
+      document.body.classList.add("dark")
+    } else {
+      document.body.classList.remove("dark")
+    }
+  }, [darkMode])
 
   function addExpense(expense) {
     setExpenses([...expenses, expense])
